@@ -1,0 +1,11 @@
+node_modules/
+auth/
+.wwebjs_auth/
+.wwebjs_cache/
+database.json
+archive.json
+log-reminder.json
+cache-psi.txt
+cache-arteria.txt
+package-lock.json
+AGENTS.md
